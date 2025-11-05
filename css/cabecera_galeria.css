@@ -1,0 +1,62 @@
+#header_principal,#galeria{
+    float: left;
+}
+
+#header_principal{
+    position: relative;
+    width:245px;
+    margin-left:30px;
+    
+   
+}
+#header_principal .logo{
+   position: relative;
+    width: 224px;
+    height: 225px;
+     background-image: url(../assets/logo.png);
+    
+}
+ #header_principal form{
+    position: relative;
+    width: 230px;
+    margin: 10px auto 0 auto;
+ }
+
+ #header_principal form label{
+    display: block;
+    font-weight: bold;
+ }
+ #header_principal form input [type=text]{
+     
+     padding: 5px 10px 5px 10px;
+ }
+ #header_principal form button{
+    background-color: #c10a07;
+    color: #fff;
+    padding: 0px 8px 0px 8px;
+    
+ }
+
+ #galeria{
+    position:relative;
+    width: 647px;
+    height: 307px;
+    margin: 21px 0 0 13px;
+    background-image: url(../assets/bgg.png);
+    
+ }
+
+  #galeria figure{
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    margin: 12px 0px 0px 12px;
+    
+  }
+#galeria img{
+    width: 101px;
+    height: 101px;
+    
+
+}
+               
